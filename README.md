@@ -72,7 +72,8 @@ tracked exactly like a camera.
 likeness also drives Gaussian-splat avatars of real people.
 [likeness-capture](https://github.com/raincrash/likeness-capture) turns a video into a dataset with the same
 tracker and face model, and [likeness-splat](https://github.com/raincrash/likeness-splat) trains the avatar and
-drives it live with likeness. likeness-splat's README walks through all three.
+drives it live with likeness. [likeness-metrics](https://github.com/raincrash/likeness-metrics) measures how good
+the result is. likeness-splat's README walks through the pipeline.
 
 ## Quick start
 
