@@ -76,11 +76,11 @@
     "@types/node": "^20.19.43",
     "@types/three": "^0.187.0",
     "@types/ws": "8.18.2",
+    "three": "0.187.0",
     "typescript": "5.9.3",
-    "vite": "4.5.14",
-    "three": "0.187.0"
+    "vite": "6.4.6"
   },
   "engines": {
-    "node": ">=16"
+    "node": ">=18"
   }
 }

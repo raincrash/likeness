@@ -85,7 +85,7 @@ npm run dev
 ```
 
 Open http://localhost:5173 and press **Start camera**, or **No camera? Try a demo face**.
-Requires Node 16+ and a browser with WebGL and camera access (`https://` or `localhost`).
+Requires Node 18+ and a browser with WebGL and camera access (`https://` or `localhost`).
 
 ## Installation
 
